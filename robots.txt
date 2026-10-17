@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://p-f2560d414c.donglanrc.cn/sitemap.xml
